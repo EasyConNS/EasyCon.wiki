@@ -8,23 +8,21 @@ Arduino Uno R3 ATmega 16U2由于驱动问题很难搞，如果是win7，win8，w
 
 - Arduino Uno R3 ATmega 16U2版本单片机一个
 
-![image-20200302013620627](C:\Users\elmag\AppData\Roaming\Typora\typora-user-images\image-20200302013620627.png)
+![image-20220916124935431](http://img.elmagnifico.tech:9514/static/upload/elmagnifico/202209161249510.png)
 
 - USB-A 转USB-B 线一根
 
-![image-20200302013626911](C:\Users\elmag\AppData\Roaming\Typora\typora-user-images\image-20200302013626911.png)
+![image-20220916124945715](http://img.elmagnifico.tech:9514/static/upload/elmagnifico/202209161249756.png)
 
 
 
 - 串口转USB一个
 
-![image-20200302014646227](C:\Users\elmag\AppData\Roaming\Typora\typora-user-images\image-20200302014646227.png)
-
-
+![image-20220916124650548](http://img.elmagnifico.tech:9514/static/upload/elmagnifico/202209161246591.png)
 
 - 杜邦线若干（母对母，公对母，公对公）
 
-  ![image-20200302014201027](C:\Users\elmag\AppData\Roaming\Typora\typora-user-images\image-20200302014201027.png)
+  ![image-20220916124716073](http://img.elmagnifico.tech:9514/static/upload/elmagnifico/202209161247113.png)
 
 ###  第一次烧程序
 
@@ -43,7 +41,7 @@ Arduino Uno R3 ATmega 16U2由于驱动问题很难搞，如果是win7，win8，w
 - 默认单片机启动是直接跑应用程序的，只有进入boot模式才能在PC下烧写
 - 如果听不到上面的usb连接声音，切换usb口，或者重启电脑重试，如果还不行，联系店家退货
 
-![image-20200302013649370](C:\Users\elmag\AppData\Roaming\Typora\typora-user-images\image-20200302013649370.png)
+![image-20220916125017824](http://img.elmagnifico.tech:9514/static/upload/elmagnifico/202209161250885.png)
 
 #### 烧写软件
 
@@ -53,7 +51,7 @@ Arduino Uno R3 ATmega 16U2由于驱动问题很难搞，如果是win7，win8，w
 
 安装完以后打开是这样的：
 
-![image-20200302015405945](C:\Users\elmag\AppData\Roaming\Typora\typora-user-images\image-20200302015405945.png)
+![image-20220916125028721](http://img.elmagnifico.tech:9514/static/upload/elmagnifico/202209161250754.png)
 
 #### 安装驱动
 
@@ -63,19 +61,19 @@ Arduino Uno R3 ATmega 16U2由于驱动问题很难搞，如果是win7，win8，w
 
 > https://www.arduino.cn/thread-1008-1-1.html 
 
-![image-20200302162508401](.\单片机使用教程.assets\image-20200302162508401.png)
+![image-20200302162508401](http://img.elmagnifico.tech:9514/static/upload/elmagnifico/202209161207338.png)
 
 然后右键设备，选择从我的计算机查找驱动
 
-![image-20200302163223192](.\单片机使用教程.assets\image-20200302163223192.png)
+![image-20200302163223192](http://img.elmagnifico.tech:9514/static/upload/elmagnifico/202209161207320.png)
 
 驱动路径指定到你的Flip安装路径下的usb文件夹
 
-![image-20200302163351490](.\单片机使用教程.assets\image-20200302163351490.png)
+![image-20200302163351490](http://img.elmagnifico.tech:9514/static/upload/elmagnifico/202209161207794.png)
 
 稍后就会提示你安装成功，Flip就能识别到了
 
-![image-20200302164936494](.\单片机使用教程.assets\image-20200302164936494.png)
+![image-20200302164936494](http://img.elmagnifico.tech:9514/static/upload/elmagnifico/202209161207881.png)
 
 - 注意如果你安装完不是叫这个名字而是com什么的，大概率你买错单片机了，买了所谓的增强版，这种情况下请联系店家退货换货。
 
@@ -83,15 +81,15 @@ Arduino Uno R3 ATmega 16U2由于驱动问题很难搞，如果是win7，win8，w
 
 选择主芯片：
 
-![image-20200302015501225](C:\Users\elmag\AppData\Roaming\Typora\typora-user-images\image-20200302015501225.png)
+![image-20220916125050936](http://img.elmagnifico.tech:9514/static/upload/elmagnifico/202209161250968.png)
 
 连接设备：
 
-![image-20200302165721732](.\单片机使用教程.assets\image-20200302165721732.png)
+![image-20200302165721732](http://img.elmagnifico.tech:9514/static/upload/elmagnifico/202209161207527.png)
 
 然后选择USB open
 
-![image-20200302170002968](.\单片机使用教程.assets\image-20200302170002968.png)
+![image-20200302170002968](http://img.elmagnifico.tech:9514/static/upload/elmagnifico/202209161207938.png)
 
 如果上面驱动是安装成功并且正常工作的话，这里点了以后就能正常连接上单片机了
 
@@ -101,7 +99,7 @@ Arduino Uno R3 ATmega 16U2由于驱动问题很难搞，如果是win7，win8，w
 
 - 注意目录中不要出现中文路径或者是类似空格之类的特殊路径符合
 
-![image-20200302015549394](C:\Users\elmag\AppData\Roaming\Typora\typora-user-images\image-20200302015549394.png)
+![image-20220916125114669](http://img.elmagnifico.tech:9514/static/upload/elmagnifico/202209161251701.png)
 
 最后，勾选上Blank Check 点击Run 稍等几秒亮起四个绿灯则代表固件成功刷入，就正式可以使用伊机控了
 
@@ -111,7 +109,7 @@ Arduino Uno R3 ATmega 16U2由于驱动问题很难搞，如果是win7，win8，w
 
 ### 串口和单片机以及PC的连接
 
-![image-20200314204632831](.\单片机使用教程.assets\image-20200314204632831.png)
+![image-20200314204632831](http://img.elmagnifico.tech:9514/static/upload/elmagnifico/202209161207602.png)
 
 一般串口都会有TX什么什么或者是RX什么什么，还有一个GND，这三根线是我们要连接的
 
@@ -124,11 +122,11 @@ TXO-->TX->1
 RXI-->RX<-0
 ```
 
-![image-20200302021423828](C:\Users\elmag\AppData\Roaming\Typora\typora-user-images\image-20200302021423828.png)
+![image-20220916125128657](http://img.elmagnifico.tech:9514/static/upload/elmagnifico/202209161251700.png)
 
 - 串口可能需要串口驱动，问店家要，装好以后可以在设备管理器里面看到对应的串口设备和串口号，类似于下图，但是名字可能不一样。
 
-![image-20200314204309892](.\单片机使用教程.assets\image-20200314204309892.png)
+![image-20200314204309892](http://img.elmagnifico.tech:9514/static/upload/elmagnifico/202209161208513.png)
 
 这样连好以后，就可以开始伊机控的各种操作了。
 
@@ -138,50 +136,4 @@ RXI-->RX<-0
 
 - 在注意一下伊机控这里必须要使用自动搜索端口，如果提示搜不到，尝试交换tx和rx
 - 如果还搜不到，先断开单片机到switch的连接，同时断开串口到pc的连接，但是串口和单片机还是通过杜邦线连接的，然后先插入单片机到switch，再插入串口到pc
-
-
-
-### 全家福
-
-最后来几个不同模式的全家福
-
-![image-20200302115340411](.\单片机使用教程.assets\image-20200302115340411.png)
-
-标准的铃落使用方式，switch-转接线-单片机-串口-pc
-
-
-
-![image-20200302115229655](.\单片机使用教程.assets\image-20200302115229655.png)
-
-这个是使用三合一固件+底座的使用方式，留出的两个公杜邦头用来跳程序
-
-
-
-![image-20200302121255963](.\单片机使用教程.assets\image-20200302121255963.png)
-
-使用拓展坞的模式
-
-
-
-![image-20200302022439775](.\单片机使用教程.assets\image-20200302022439775.png)
-
-我自己的，teensy2.0 + USB-A转Type-C ，固件模式，走哪都能插
-
-
-
-![image-20200302120253016](.\单片机使用教程.assets\image-20200302120253016.png)
-
-我自己的，teensy2.0 + 拓展坞 ，可以充电续航就没有问题了，固件模式，走哪都能插
-
-## 群
-
-NS宝可梦剑盾 
-
-一群活动群 490570154 
-
-二群车主群27775142 
-
-三群伊机控946057081，伊机控相关的都在这里
-
-四群乱数讨论群 755843002
 

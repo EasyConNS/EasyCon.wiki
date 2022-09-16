@@ -52,7 +52,7 @@ google商店链接，群里也有同名APP
 
 1.打开APP，然后选择一种手柄，这三种随便选哪个都行，一般建议选Pro吧
 
-![image-20200404020431219](.\手机蓝牙模拟joycon自动化.assets\image-20200404020431219.png)
+![image-20200404020431219](http://img.elmagnifico.tech:9514/static/upload/elmagnifico/202209161206331.png)
 
 2.第一次打开会提示你需要蓝牙地址，你可以选择不输入跳过，也可以选择输入你的蓝牙地址（输入蓝牙地址建立连接会更快更稳定一点）
 
@@ -66,25 +66,25 @@ google商店链接，群里也有同名APP
 
 3.打开switch里的手柄匹配界面，点击L和R或者SL和SR，然后等待手机提示蓝牙匹配，选择接受
 
-![image-20200404021006302](.\手机蓝牙模拟joycon自动化.assets\image-20200404021006302.png)
+![image-20200404021006302](http://img.elmagnifico.tech:9514/static/upload/elmagnifico/202209161206648.png)
 
 接着就能看到对应的PRO出现在NS里了，可以尝试操作一下，应该都有反应，如果延迟过高请重新匹配，重做上面的操作。
 
-![image-20200404020257550](.\手机蓝牙模拟joycon自动化.assets\image-20200404020257550.png)
+![image-20200404020257550](http://img.elmagnifico.tech:9514/static/upload/elmagnifico/202209161206705.png)
 
 ## 使用Macros
 
 1.划出菜单，选择Select Custom UI
 
-![image-20200404021144898](.\手机蓝牙模拟joycon自动化.assets\image-20200404021144898.png)
+![image-20200404021144898](http://img.elmagnifico.tech:9514/static/upload/elmagnifico/202209161206754.png)
 
 2.选择Poke Macros，打开可能会报错，报错的话，返回重新再打开就行了
 
-![image-20200404021310209](.\手机蓝牙模拟joycon自动化.assets\image-20200404021310209.png)
+![image-20200404021310209](http://img.elmagnifico.tech:9514/static/upload/elmagnifico/202209161206830.png)
 
 3.然后就可以看到这个界面，有刷帧，孵蛋啊什么的，这里设置一下刷帧的帧数，然后选择一下日期的格式，一般都是中国的（不同格式，年月日所在位置不同），点击Info可以查看脚本如何使用，前置要求什么的
 
-![image-20200404021349255](.\手机蓝牙模拟joycon自动化.assets\image-20200404021349255.png)
+![image-20200404021349255](http://img.elmagnifico.tech:9514/static/upload/elmagnifico/202209161206652.png)
 
 4.点击播放按键，就会自动开始刷帧了
 
