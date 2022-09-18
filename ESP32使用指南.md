@@ -31,9 +31,17 @@ ESP32建议购买ESP32-WROOM-32、ESP32-WROOM-32E、ESP32-WROOM-32D，任何使�
 
 #### 推荐
 
-![image-20220915233436739](http://img.elmagnifico.tech:9514/static/upload/elmagnifico/202209152334802.png)
+![image-20220918205306450](http://img.elmagnifico.tech:9514/static/upload/elmagnifico/202209182053515.png)
 
-不差钱可以买这样的，带屏幕+按键，平常用起来也方便，后续会更新屏幕和按键交互
+- 按键是按照引脚15对齐的，正面和屏幕一致
+
+不差钱可以买这样的，带屏幕+按键，平常用起来也方便
+
+![image-20220918205817738](http://img.elmagnifico.tech:9514/static/upload/elmagnifico/202209182058913.png)
+
+如果是4*4键盘，定义如图，其他按键时重复功能（IO不够用）
+
+![image-20220918205929241](http://img.elmagnifico.tech:9514/static/upload/elmagnifico/202209182059355.png)
 
 
 
@@ -68,6 +76,12 @@ ESP32建议购买ESP32-WROOM-32、ESP32-WROOM-32E、ESP32-WROOM-32D，任何使�
 
 
 淘宝名称为：**ESP32 WIFI蓝牙开发板CP2102版USB转串口扩展MicroUSB接口** (挂羊头卖狗肉，图上有屏幕，实际发货没有）
+
+
+
+## 驱动
+
+第一次可能没有驱动，串口找不到，请先安装驱动，根据你板子自己找驱动或者问店家，cp210x的在群文件，其他自己解决
 
 
 
