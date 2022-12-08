@@ -21,6 +21,8 @@ STM32系列目前价格比较低，相对于UNO和Teensy性价比更高一些，
 
 
 
+
+
 ## 准备
 
 - STM32单片机一个
@@ -51,11 +53,11 @@ STM32系列目前价格比较低，相对于UNO和Teensy性价比更高一些，
 
 #### 连接串口
 
-![image-20221205225506176](http://img.elmagnifico.tech:9514/static/upload/elmagnifico/202212052255259.png)
+![image-20221208201930379](http://img.elmagnifico.tech:9514/static/upload/elmagnifico/202212082019517.png)
 
-TX连接PA9
+TX连接PA10
 
-RX连接PA10
+RX连接PA9
 
 GND连接GND
 
@@ -108,7 +110,7 @@ GND连接GND
 
 然后按下重启按键或者断电重连，LED开始闪烁，表示正常工作了，连接如图所示
 
-![image-20221205225329731](http://img.elmagnifico.tech:9514/static/upload/elmagnifico/202212052253809.png)
+![image-20221208202101706](http://img.elmagnifico.tech:9514/static/upload/elmagnifico/202212082021802.png)
 
 
 
