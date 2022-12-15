@@ -1,8 +1,8 @@
 # EasyCon STM32系列单片机使用指南
 
+STM32系列目前价格比较低，相对于UNO和Teensy性价比更高一些，有线连接比ESP32更稳定一些。
 
-
-STM32系列目前价格比较低，相对于UNO和Teensy性价比更高一些，有线连接比ESP32更稳定一些
+烧写指南适配所有STM32系列的芯片
 
 
 
@@ -18,8 +18,6 @@ STM32系列目前价格比较低，相对于UNO和Teensy性价比更高一些，
 - STM32F411CEU6
 
 国产的某些可以平替的芯片，也同样支持
-
-
 
 
 
@@ -53,7 +51,9 @@ STM32系列目前价格比较低，相对于UNO和Teensy性价比更高一些，
 
 #### 连接串口
 
-![image-20221208201930379](http://img.elmagnifico.tech:9514/static/upload/elmagnifico/202212082019517.png)
+![image-20221216014405379](http://img.elmagnifico.tech:9514/static/upload/elmagnifico/202212160144473.png)
+
+**如果串口上有3V3、VCC、5V的选择，那么用跳帽连接VCC和3V3，没有的话就忽略**
 
 TX连接PA10
 
@@ -61,47 +61,74 @@ RX连接PA9
 
 GND连接GND
 
+**VCC连接VCC（仅烧写时需要，其他时间可以不连接）**
+
 单片机的USB口连接NS
 
 串口的USB口连接电脑
-
-如果串口上有3V3、VCC、5V的选择，那么用跳帽连接VCC和3V3
 
 
 
 #### 烧写准备
 
-烧写需要ISP下载软件`FlyMcu.exe`，群内有下载
+烧写需要ISP下载软件`STMFlashLoader Demo`，群内有下载
 
-![image-20221205222750555](http://img.elmagnifico.tech:9514/static/upload/elmagnifico/202212052227642.png)
+![image-20221216004807910](http://img.elmagnifico.tech:9514/static/upload/elmagnifico/202212160048994.png)
 
 将单片机boot切换为
 
 - BOOT0选择1，BOOT0用跳帽连接靠近1的那两个引脚
 - BOOT1选择0，BOOT1用跳帽连接靠近0的那两个引脚
 
+**然后按下RESET**
 
+或者
+
+**如果boot0是按键方式，且没有boot1而是NRST，那么先按下NRST，再按下BOOT0，再松开NRST，等1s后松开boot0，让单片机进入到boot模式中**
+
+![image-20221216005353499](http://img.elmagnifico.tech:9514/static/upload/elmagnifico/202212160053574.png)
 
 #### 烧写
 
-![image-20221205224040748](http://img.elmagnifico.tech:9514/static/upload/elmagnifico/202212052240793.png)
+打开软件，根据你的串口选择对应的，其他设置默认即可
 
-最好点一下单片机上的reset或者断开单片机电源重新上电以后再操作
+![image-20221216005551913](http://img.elmagnifico.tech:9514/static/upload/elmagnifico/202212160055947.png)
 
-1. 根据你的单片机选择对应名称的固件，不要选错了，会出问题的
-2. 选择刚才的串口
-3. 波特率选择115200
-4. 选择不使用RTS和DTR
-5. 勾选校验
-6. 开始编程，等待进度条走完
+正常就看到这个画面，继续next，如果卡住报错，那就重新按，重新来过
 
-烧写成后有类似显示，如果提示失败，请从第一步开始检查，重新来过即可
+![image-20221216010316206](http://img.elmagnifico.tech:9514/static/upload/elmagnifico/202212160103239.png)
 
-![image-20221205224102054](http://img.elmagnifico.tech:9514/static/upload/elmagnifico/202212052241095.png)
+接着会识别出来是什么芯片，next
+
+![image-20221216010448693](http://img.elmagnifico.tech:9514/static/upload/elmagnifico/202212160104725.png)
+
+然后看到烧写选项
+
+![image-20221216010544294](http://img.elmagnifico.tech:9514/static/upload/elmagnifico/202212160105326.png)
+
+1.选择下载
+
+2.选择需要烧写的固件，根据你的型号选择，不能选错
+
+3.选择全部擦除
+
+4.烧写完跳转到程序
+
+5.验证下载
+
+6.下一步
+
+![image-20221216013459978](http://img.elmagnifico.tech:9514/static/upload/elmagnifico/202212160135013.png)
+
+等他擦除和下载完成即可关闭
+
+![image-20221216013508164](http://img.elmagnifico.tech:9514/static/upload/elmagnifico/202212160135194.png)
 
 
 
 #### 恢复boot
+
+断开单片机和串口的VCC连接
 
 将单片机boot切换为
 
@@ -111,6 +138,8 @@ GND连接GND
 然后按下重启按键或者断电重连，LED开始闪烁，表示正常工作了，连接如图所示
 
 ![image-20221208202101706](http://img.elmagnifico.tech:9514/static/upload/elmagnifico/202212082021802.png)
+
+- **按键式BOOT的单片机，直接重启即可**
 
 
 
@@ -122,11 +151,24 @@ GND连接GND
 
 
 
-
-
 ## 开源
 
 使用EasyConAPI，适配STM32芯片的例程
 
 > https://github.com/EasyConNS/EasyConAPI
 
+
+
+## 常见问题
+
+如果反复烧写出现这个情况，请把串口的3V3（VCC）连接到开发板的3V3，断开NS的连接，然后再重试即可
+
+![image-20221216013824774](http://img.elmagnifico.tech:9514/static/upload/elmagnifico/202212160138802.png)
+
+
+
+
+
+擦除失败，重新来过即可（或者解除写保护和读保护以后再擦除，每次解除读或者写保护，都需要重新连接一遍）
+
+![image-20221216010722936](http://img.elmagnifico.tech:9514/static/upload/elmagnifico/202212160107967.png)
